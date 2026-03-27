@@ -1,10 +1,15 @@
 ## Hi there 👋
+### Practicando!
 
+-Bienvenido, lo que estas a punto de ver son los intentos de un pobre estudiante desesperado que no entiende nada, ni siquiera se como llegue aqui!
+-Este lugar esta abierto a consejos asi que si tienes ganas de dar uno no te lo aguantes
+-aprendiendo java como lenguaje inicial
+-Busco algun dia terminar mi carrera C:
 <!--
 **Angel-Pulido/Angel-Pulido** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
-
+-
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
